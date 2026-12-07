@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Streaming identical video frames over TCP and UDP with Python sockets.">
+  <title>Video over sockets · bxkdb</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="wordmark" href="../" aria-label="bxkdb home">bxkdb<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../#about">About</a>
+      <a href="../#coursework">Coursework</a>
+      <a href="https://github.com/bxkdb">GitHub ↗</a>
+    </nav>
+  </header>
+  <main id="main" class="project-page">
+    <article class="wrap">
+      <div class="project-content">
+        <a href="../#coursework">← Back to selected coursework</a>
+        <h1>Video over sockets</h1>
+        <p class="lead">Streaming identical video frames over TCP and UDP with Python sockets.</p>
+        <section>
+          <h2>Implementation</h2>
+          <p>A sender streams 45 independently compressed JPEG frames at 15 frames per second. TCP uses a header to find frame boundaries in the byte stream. UDP splits frames into chunks that the receiver reassembles by frame number and chunk index.</p>
+        </section>
+        <section>
+          <h2>Results</h2>
+          <p>Both protocols delivered all 45 frames in clean loopback trials. In a separate UDP run, deliberately omitting one chunk from every tenth frame reduced delivery to 41 complete frames. A Wireshark capture shows the TCP handshake and ACKs alongside the UDP datagrams.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap footer"><p>bxkdb · CSI205TC</p><a href="https://github.com/bxkdb">GitHub ↗</a></footer>
+</body>
+</html>
