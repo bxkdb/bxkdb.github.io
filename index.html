@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="bxkdb's portfolio for networking and distributed computing.">
+  <title>bxkdb — Networking &amp; distributed computing</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="wordmark" href="#about" aria-label="bxkdb home">bxkdb<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#coursework">Coursework</a>
+      <a href="https://github.com/bxkdb">GitHub ↗</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="about" class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <p class="kicker"><span aria-hidden="true"></span> Networking &amp; distributed computing</p>
+        <h1 id="headline">Learning how<br> systems <em>connect.</em></h1>
+        <p class="lead">I’m bxkdb. This portfolio brings together my coursework in socket programming, distributed data processing, and machine learning with Spark.</p>
+        <a class="button" href="#coursework">Explore coursework <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="network" aria-label="A client sends data to a service using TCP or UDP">
+        <div class="diagram" aria-hidden="true">
+          <span class="endpoint origin"><i></i><b>Client</b></span>
+          <div class="routes"><span>TCP</span><span>UDP</span></div>
+          <span class="endpoint destination"><i></i><b>Service</b></span>
+        </div>
+        <figcaption>One application, two transport protocols</figcaption>
+      </figure>
+    </section>
+    <section id="coursework" class="coursework" aria-labelledby="projects">
+      <div class="wrap">
+        <h2 id="projects">Selected coursework</h2>
+        <div class="projects">
+          <article>
+            <h3>Video over sockets</h3>
+            <p>Compare delivery, latency, and packet structure when streaming the same frames over TCP and UDP.</p>
+          </article>
+          <article>
+            <h3>Distributed word count</h3>
+            <p>Implement MapReduce in Python and run the same word-counting task with Hadoop and Spark.</p>
+          </article>
+          <article>
+            <h3>Classification with Spark</h3>
+            <p>Build a classification pipeline with Spark MLlib and evaluate it on a held-out test set.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><p>bxkdb · CSI205TC</p><a href="https://github.com/bxkdb">GitHub ↗</a></footer>
+</body>
+</html>
